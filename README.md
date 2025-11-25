@@ -1,16 +1,61 @@
-# React + Vite
+# GreenThumb — Friendly Houseplants Shop
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Live site: https://<your-netlify-site>.netlify.app
+Repo: https://github.com/AKHIL-ALAL/greenthumb
 
-Currently, two official plugins are available:
+## Project summary
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+GreenThumb is a small single-page React app (Vite) that sells six houseplants. It demonstrates basic e-commerce flows using Redux for state management: product listing with categories, add-to-cart, cart management (increase/decrease/delete), and a checkout placeholder that clears the cart.
 
-## React Compiler
+## Features (mapped to rubric)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **GitHub public repository**: https://github.com/AKHIL-ALAL/greenthumb
+- **Redux files & logic**: `src/redux/cartSlice.js`, `src/redux/store.js`
+- **Landing page**
+  - Background image (hero)
+  - Company name: _GreenThumb_
+  - Paragraph about the company
+  - "Get Started" button linking to `/products`
+- **Product listing page**
+  - 6 unique houseplants (thumbnail, name, price)
+  - Grouped into 3+ categories with filter buttons
+  - Add to Cart button per product:
+    - increments cart badge
+    - disables after adding
+    - adds correct product to Redux cart
+- **Header**
+  - Appears on every page
+  - Cart icon with numeric badge showing total items
+  - Navigation to Products and Cart
+- **Shopping cart page**
+  - Shows total number of plants
+  - Shows total cost
+  - Each cart item shows thumbnail, name, unit price
+  - Increase / Decrease / Delete actions (update Redux and totals)
+  - Checkout button (displays "Coming Soon" and clears cart)
+  - Continue shopping link to products
 
-## Expanding the ESLint configuration
+## How to run locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone repo:
+   ```bash
+   git clone https://github.com/AKHIL-ALAL/greenthumb.git
+   cd greenthumb
+   ```
+
+````
+
+2. Install:
+
+   ```bash
+   npm install
+   ```
+
+3. Start dev server:
+
+   ```bash
+   npm run dev
+   ```
+
+4. Open [http://localhost:5173](http://localhost:5173)
+````
